@@ -1,0 +1,6 @@
+{
+  "name": "AI Time Portal",
+  "description": "A sci-fi temporal explorer that allows users to travel to different historical years, view AI-generated visual reconstructions, and hold real-time sub-space chats with historical figures.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
