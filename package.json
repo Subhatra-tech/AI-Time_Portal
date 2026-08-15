@@ -21,7 +21,6 @@
     "msedge-tts": "^2.0.7",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
-    "vite": "^6.2.3"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
